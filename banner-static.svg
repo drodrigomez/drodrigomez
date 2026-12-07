@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Daniel Rodriguez">
+  <defs><linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1FA971"/><stop offset="100%" stop-color="#67C9A3"/></linearGradient></defs>
+  <rect width="1200" height="246" rx="6" fill="url(#hero)"/>
+  <text x="600" y="135" font-family="DejaVu Sans, Arial, sans-serif" font-size="78" font-weight="700" text-anchor="middle" fill="#1F2A24">Daniel Rodriguez</text>
+  <text x="600" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#2C3E36">Systems Engineer | Business Intelligence | Infrastructure | QA</text>
+</svg>
