@@ -18,54 +18,17 @@ I work with business applications, databases and Linux server environments, supp
 
 
 
+
 ## Main Responsibilities
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/01%20%2F%20DATA%20%26%20ANALYTICS-2D6A5B?style=flat" alt="Data & Analytics" />
-      <h3>Business Intelligence</h3>
-      <p>
-        Dashboards, analytical reports and operational KPIs
-        with <b>Zoho Analytics</b> and <b>SQL</b> to support
-        data-driven decisions.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/02%20%2F%20PLATFORMS%20%26%20QUALITY-55786D?style=flat" alt="Platforms & Quality" />
-      <h3>Application Support &amp; QA</h3>
-      <p>
-        Support, troubleshooting and manual functional
-        testing across <b>OPFusion Web &amp; App</b>,
-        <b>ComexPro</b>, <b>WMS</b> and <b>BizTrack</b>.
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <picture>
+    <img
+      src="./main-responsibilities-cards.svg"
+      alt="Main Responsibilities"
+      width="100%"
+    />
+  </picture>
+</p>
 
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/03%20%2F%20SYSTEMS%20%26%20RELIABILITY-8C7956?style=flat" alt="Systems & Reliability" />
-      <h3>Infrastructure &amp; Automation</h3>
-      <p>
-        <b>Linux VPS</b>, databases, user access,
-        cloud backups and monitoring, including
-        automated application login checks.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/04%20%2F%20DELIVERY%20%26%20WEB-667780?style=flat" alt="Delivery & Web" />
-      <h3>Deployments &amp; Web</h3>
-      <p>
-        Development-to-production releases with
-        <b>Git</b> and <b>Bitbucket</b>, alongside
-        <b>WordPress</b> administration
-        and maintenance.
-      </p>
-    </td>
-  </tr>
-</table>
 
