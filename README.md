@@ -12,3 +12,14 @@ I work with business applications, databases and Linux server environments, supp
 <p align="left">
   <img src="./professional-focus.svg" alt="Professional Focus" />
 </p>
+
+
+## Main Responsibilities
+
+- **Business Intelligence:** Development and maintenance of dashboards, reports and KPIs using Zoho Analytics and SQL.
+- **Application Support:** Technical and functional support for OPFusion Web and App, ComexPro, WMS and BizTrack.
+- **Software Quality Assurance:** Manual functional testing, bug identification, validation of fixes and release verification.
+- **Infrastructure Administration:** Management of Linux VPS, databases, server services, user permissions and development/production environments.
+- **Automation & Monitoring:** Automated backups, cloud synchronization, server maintenance and application login monitoring.
+- **Version Control & Deployments:** Management of software releases using Git and Bitbucket, including deployment from development to production.
+- **Web Administration:** Configuration, maintenance and administration of WordPress websites.
