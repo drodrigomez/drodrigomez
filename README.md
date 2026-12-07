@@ -1,6 +1,7 @@
+
 <p align="center">
   <picture>
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=175&text=Daniel%20Rodriguez&fontSize=52&fontColor=1F2A24&fontAlignY=40&color=0:1FA971,100:67C9A3&desc=Systems%20Engineer%20%7C%20Business%20Intelligence%20%7C%20Infrastructure%20%7C%20QA&descSize=15&descAlignY=66&descColor=2C3E36&animation=fadeIn" alt="Daniel Rodriguez" />
+    <img width="100%" src="./banner-fadein.gif" alt="Daniel Rodriguez" />
   </picture>
 </p>
 
@@ -16,9 +17,6 @@ I work with business applications, databases and Linux server environments, supp
   </picture>
 </p>
 
-
-
-
 ## Main Responsibilities
 
 <p align="left">
@@ -32,3 +30,46 @@ I work with business applications, databases and Linux server environments, supp
 </p>
 
 
+## Technologies & Tools
+
+<h3>
+  <picture>
+    <img src="./tech-heading-01.svg" alt="01 Business Intelligence & Data" />
+  </picture>
+</h3>
+
+<p><b>Zoho Analytics</b></p>
+<p>SQL &nbsp; / &nbsp; MySQL &nbsp; / &nbsp; MariaDB</p>
+
+<hr>
+
+<h3>
+  <picture>
+    <img src="./tech-heading-02.svg" alt="02 Infrastructure & Automation" />
+  </picture>
+</h3>
+
+<p><b>Linux &nbsp; / &nbsp; Bash &nbsp; / &nbsp; Rclone</b></p>
+<p>Cron &nbsp; / &nbsp; Site24x7 &nbsp; / &nbsp; SSH &nbsp; / &nbsp; SFTP</p>
+
+<hr>
+
+<h3>
+  <picture>
+    <img src="./tech-heading-03.svg" alt="03 Development & Deployment" />
+  </picture>
+</h3>
+
+<p><b>VS Code &nbsp; / &nbsp; Git &nbsp; / &nbsp; Bitbucket</b></p>
+<p>JavaScript &nbsp; / &nbsp; HTML &nbsp; / &nbsp; CSS</p>
+
+<hr>
+
+<h3>
+  <picture>
+    <img src="./tech-heading-04.svg" alt="04 Business Platforms" />
+  </picture>
+</h3>
+
+<p><b>OPFusion &nbsp; / &nbsp; ComexPro &nbsp; / &nbsp; WMS</b></p>
+<p>BizTrack &nbsp; / &nbsp; WordPress</p>
