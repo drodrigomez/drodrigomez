@@ -1,15 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="933" height="38" viewBox="0 0 933 38" role="img" aria-label="Professional Focus">
-<title>Professional Focus</title>
-<rect x="0" y="2" width="193" height="34" rx="3" fill="#2D6A5B"/>
-<text x="96.5" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Business Intelligence</text>
-<rect x="200" y="2" width="153" height="34" rx="3" fill="#526D82"/>
-<text x="276.5" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">IT Infrastructure</text>
-<rect x="360" y="2" width="117" height="34" rx="3" fill="#8C7956"/>
-<text x="418.5" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Automation</text>
-<rect x="484" y="2" width="182" height="34" rx="3" fill="#55786D"/>
-<text x="575.0" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Application Support</text>
-<rect x="673" y="2" width="123" height="34" rx="3" fill="#736783"/>
-<text x="734.5" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Software QA</text>
-<rect x="803" y="2" width="130" height="34" rx="3" fill="#667780"/>
-<text x="868.0" y="19" dominant-baseline="middle" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Deployments</text>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="829" height="28"
+     viewBox="0 0 829 28"
+     role="img" aria-label="Professional Focus">
+
+  <title>Professional Focus</title>
+
+  <rect x="0" y="1" width="173" height="26" rx="3" fill="#2D6A5B"/>
+  <text x="86.5" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    Business Intelligence
+  </text>
+
+  <rect x="180" y="1" width="135" height="26" rx="3" fill="#526D82"/>
+  <text x="247.5" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    IT Infrastructure
+  </text>
+
+  <rect x="322" y="1" width="102" height="26" rx="3" fill="#8C7956"/>
+  <text x="373" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    Automation
+  </text>
+
+  <rect x="431" y="1" width="162" height="26" rx="3" fill="#55786D"/>
+  <text x="512" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    Application Support
+  </text>
+
+  <rect x="600" y="1" width="108" height="26" rx="3" fill="#736783"/>
+  <text x="654" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    Software QA
+  </text>
+
+  <rect x="715" y="1" width="114" height="26" rx="3" fill="#667780"/>
+  <text x="772" y="14" dominant-baseline="middle" text-anchor="middle"
+        font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">
+    Deployments
+  </text>
+
 </svg>
