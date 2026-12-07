@@ -24,7 +24,7 @@ I work with business applications, databases and Linux server environments, supp
 <p align="left">
   <picture>
     <img
-      src="./main-responsibilities-cards.svg"
+      src="./main-responsibilities-cards2.svg"
       alt="Main Responsibilities"
       width="100%"
     />
