@@ -73,3 +73,32 @@ I work with business applications, databases and Linux server environments, supp
 
 <p><b>OPFusion &nbsp; / &nbsp; ComexPro &nbsp; / &nbsp; WMS</b></p>
 <p>BizTrack &nbsp; / &nbsp; WordPress</p>
+
+
+
+## Coding Activity
+
+<h3>Programming Languages</h3>
+
+<picture>
+    <img
+      src="https://wakatime.com/share/@drodrigomez/57748860-5b37-4875-9f17-41a427f37203.svg"
+      alt="Programming Languages"
+      width="75%"
+    />
+  </picture>
+
+
+<h3>Coding Activity Over Time</h3>
+
+<p align="left">
+  <picture>
+    <img
+      src="https://wakatime.com/share/@drodrigomez/fd62ba92-306f-4eed-aa0c-a0731f2d38a7.svg"
+      alt="WakaTime Coding Activity"
+      width="75%"
+    />
+  </picture>
+</p>
+
+
